@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expenses</title>
+  <link rel="stylesheet" href="styles/app.css">
+</head>
+
+<body>
+  <div id="app-frame">
+    <header>
+      <h1>Tracking</h1>
+    </header>
+    <main>
+    
+      <!-- Feature set : Income/expense tracking  -->
+      <!-- Task medium : inputting income  -->
+
+      <section id="add-income" class="input-card">
+        <h2 class="IncomeHeader">Add Income</h2>
+        <label>Source :
+          <input type="text" id="incomeSource" placeholder="e.g., Starbucks shift">
+        </label>
+        <br><br>
+        <label>Amount ($)
+          <input type="number" id="incomeAmount" min="0.01" step="0.01">
+        </label>
+        <br><br>
+        <label>Date Earned
+          <input type="date" id="incomeDate">
+        </label>
+
+        <button id="saveIncome">Save Income</button>
+
+      </section>
+
+      <section id="incomeSummary" class="balance-card" style="display:none;">
+        <h2>Income Summary</h2>
+        <p><strong>Total Income:</strong> <span id="sumIncome">$0.00</span></p>
+        <p><strong>Entries:</strong> <span id="sumCount">0</span></p>
+        <div id="incomeChart"></div>
+      </section>
+
+      <section id="add-expense" class="input-card">
+        <h2 style="color:#0072B2;">Add Expense</h2>
+        <label>Merchant
+          <input type="text" id="expenseVendor" placeholder="e.g., Chipotle">
+        </label>
+        <br><br>
+        <label>Amount ($)
+          <input type="number" id="expenseAmount" min="0.01" step="0.01">
+        </label>
+        <br><br>
+        <label>Date
+          <input type="date" id="expenseDate">
+        </label>
+        <button id="saveExpense">Save Expense</button>
+      </section>
+
+      <section id="expenseSummary" class="balance-card" style="display:none;">
+        <h2>Expense Summary</h2>
+        <p><strong>Total Spent:</strong> <span id="sumExpense">$0.00</span></p>
+        <p><strong>Entries:</strong> <span id="sumExpenseCount">0</span></p>
+        <div id="expenseChart"></div>
+      </section>
+
+      <section id="combinedSummary" class="balance-card" style="display:none;">
+        <h2>Income vs Expense</h2>
+        <div id="combinedChart"></div>
+        <p style="margin-top:.5rem;"><strong>Net:</strong> <span id="netValue">$0.00</span></p>
+      </section>
+
+
+
+
+    </main>
+    <nav class="bottom-nav">
+      <a href="index.html">🏠</a>
+      <a href="expenses.html" class="active">💰</a>
+      <a href="goals.html">🎯</a>
+      <a href="summary.html">📊</a>
+      <a href="settings.html">⚙️</a>
+    </nav>
+  </div>
+
+
+  <script src="scripts/app.js"></script>
+</body>
+
+</html>
